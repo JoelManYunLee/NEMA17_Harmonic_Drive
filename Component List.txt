@@ -1,0 +1,26 @@
+
+------------------ 
+- Component List -             
+------------------
+
+-----------------------------------------------------------------------------------------------------
+- Description	Reference	  Qty		Link						    -
+-----------------------------------------------------------------------------------------------------
+
+- Stepper Motor	(Nema 17)	x 1  Unit	https://www.omc-stepperonline.com	(axis D-cut)
+
+- Ball Bearing 	(12x18x4 mm) 	x 2  Units	https://www.aliexpress.com/item/32787161212.html
+
+- Metal Balls	(Diam 5 mm)	x 15 Units	https://www.aliexpress.com/item/1005003281616396.html
+
+- Ball Bearing 	(25x37x6 mm) 	x 1  Unit	https://www.aliexpress.com/item/32872877095.html
+
+- Allen Screw 	(M3 L18 mm) 	x 4  Units	https://www.aliexpress.com/item/1005003106092326.html
+
+- Embedded Nut	(M3x7x5 mm)	x 6  Units	https://www.aliexpress.com/item/32843018530.html
+
+
+
+-----------------------------------------------------------------------------------------------------
+
+Order according to explode View from left to right.
